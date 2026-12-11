@@ -1,0 +1,20 @@
+# 프리미엄 대형가전 추천 가이드 SEO/GEO 정보
+# 사이트: https://homeappliance.informationhot.kr/
+
+## 사이트 주제
+냉장고·세탁기·건조기 등 대형가전을 용량과 기능 기준으로 비교 정리합니다. 설치 조건과 구매 전 확인 사항을 안내합니다.
+
+## 주요 경로
+- / : 홈
+- /posts/ : 전체 글 목록
+- /categories/ : 카테고리별 글
+- /tags/ : 태그별 글
+
+## sitemap
+- /sitemap.xml : 전체 글 URL 및 수정일
+- /index.xml : RSS 피드
+
+## SEO/GEO 메타
+- 홈: WebSite + Organization JSON-LD, meta description, og:image 폴백
+- 개별 글: Article + BreadcrumbList JSON-LD
+- canonical 유지
